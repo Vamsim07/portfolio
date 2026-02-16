@@ -35,7 +35,7 @@ export default function Hero() {
           style={{ fontFamily: "'Yesteryear', cursive" }}
           className="text-5xl sm:text-6xl lg:text-7xl"
         >
-          creative
+          Welcome to My
         </motion.h2>
 
         
@@ -62,7 +62,7 @@ export default function Hero() {
           transition={{ delay: 0.8 }}
           className="mt-4 text-lg tracking-wide"
         >
-          By Donna Stroupe
+        by Vamsi
         </motion.p>
       </div>
     </div>

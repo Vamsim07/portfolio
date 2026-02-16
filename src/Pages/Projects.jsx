@@ -2,11 +2,39 @@ import { motion } from "framer-motion";
 
 export default function Projects() {
   const projects = [
-    { id: 1, title: "Project 01", link: "#" },
-    { id: 2, title: "Project 02", link: "#" },
-    { id: 3, title: "Project 03", link: "#" },
-    { id: 4, title: "Project 04", link: "#" },
-    { id: 5, title: "Project 05", link: "#" },
+    {
+      id: 1,
+      title: "Portfolio Website",
+      description:
+        "Responsive personal portfolio with React and Tailwind CSS.",
+      link: "#",
+    },
+    {
+      id: 2,
+      title: "E-Commerce App",
+      description:
+        "Full-stack MERN app with product listing, cart, and checkout.",
+      link: "#",
+    },
+    {
+      id: 3,
+      title: "Task Manager",
+      description:
+        "Task management tool with authentication and CRUD operations.",
+      link: "#",
+    },
+    {
+      id: 4,
+      title: "Blog Platform",
+      description: "Blogging platform using React, Node.js, MongoDB.",
+      link: "#",
+    },
+    {
+      id: 5,
+      title: "Social Media Clone",
+      description: "MERN stack social app with real-time chat and posts.",
+      link: "#",
+    },
   ];
 
   return (
@@ -33,8 +61,7 @@ export default function Projects() {
         </h1>
 
         <p className="mt-6 text-gray-600 max-w-md text-sm sm:text-base leading-relaxed">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          Built a full-stack web application using HTML5, CSS3, Tailwind CSS, JavaScript, React, Node.js, Express and MongoDB, featuring a responsive and user-friendly interface, modular components, dynamic backend integration, and a focus on performance, scalability, and real-world usability.
         </p>
       </motion.div>
 
@@ -48,7 +75,7 @@ export default function Projects() {
                    relative py-16 lg:py-0"
       >
         
-        <div className="absolute rotate-12 bg-yellow-100 
+        <div className="absolute rotate-12 bg-[#decbad]
                         w-[300px] sm:w-[450px] lg:w-[600px]
                         h-[350px] sm:h-[500px] lg:h-[700px]
                         rounded-lg"></div>
@@ -80,7 +107,7 @@ export default function Projects() {
                   </h3>
 
                   <p className="text-xs sm:text-sm text-gray-600 mb-2">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                    {project.description}
                   </p>
 
                   <a

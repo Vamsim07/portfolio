@@ -1,14 +1,24 @@
+import { NavLink } from "react-router-dom";
 import { motion } from "framer-motion";
-import { FaTwitter, FaLinkedin, FaInstagram, FaEnvelope, FaWhatsapp } from "react-icons/fa";
+import { FaTwitter, FaLinkedin, FaInstagram, FaEnvelope, FaWhatsapp, FaGithub } from "react-icons/fa";
 
 export default function Footer() {
-  const navLinks = ["Home", "About", "Skills", "Projects", "Work Experience", "Contact"];
+  const navLinks = [
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+    { name: "Skills", path: "/skills" },
+    { name: "Projects", path: "/projects" },
+    { name: "Work Experience", path: "/work-experience" },
+    { name: "Contact", path: "/contact" },
+  ];
   const socialLinks = [
-    { icon: <FaTwitter />, url: "https://twitter.com/" },
-    { icon: <FaLinkedin />, url: "https://linkedin.com/" },
-    { icon: <FaInstagram />, url: "https://instagram.com/" },
-    { icon: <FaEnvelope />, url: "mailto:example@email.com" },
-    { icon: <FaWhatsapp />, url: "https://wa.me/1234567890" },
+    { icon: <FaTwitter />, url: "https://x.com/Vamsim07" },
+    { icon: <FaLinkedin />, url: "https://www.linkedin.com/in/vamsim07/" },
+    { icon: <FaInstagram />, url: "https://www.instagram.com/come.wt_me/" },
+    { icon: <FaEnvelope />, url: "mailto:vamsimamidi197@gmail.com" },
+    { icon: <FaWhatsapp />, url: "https://wa.me/9948613515" },
+    { icon: <FaGithub />, url: "https://github.com/Vamsim07" },
+
   ];
 
   return (
@@ -20,10 +30,19 @@ export default function Footer() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-16 flex flex-col md:flex-row justify-between items-center gap-6">
 
-        <ul className="flex flex-wrap justify-center md:justify-start gap-6 text-gray-700 font-medium">
+        <ul className="hidden md:flex space-x-8 text-gray-700 font-medium">
           {navLinks.map((link) => (
-            <li key={link} className="hover:text-black cursor-pointer transition-colors">
-              {link}
+            <li key={link.name}>
+              <NavLink
+                to={link.path}
+                className={({ isActive }) =>
+                  isActive
+                    ? "text-black font-bold transition-colors"
+                    : "hover:text-black transition-colors"
+                }
+              >
+                {link.name}
+              </NavLink>
             </li>
           ))}
         </ul>
@@ -45,7 +64,7 @@ export default function Footer() {
 
   
       <div className="mt-6 text-center text-gray-600 text-sm">
-        © {new Date().getFullYear()} Adora Montminy. All rights reserved.
+        © {new Date().getFullYear()} Vamsi Mamidi. All rights reserved.
       </div>
     </motion.footer>
   );
