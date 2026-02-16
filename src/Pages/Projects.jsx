@@ -1,0 +1,100 @@
+import { motion } from "framer-motion";
+
+export default function Projects() {
+  const projects = [
+    { id: 1, title: "Project 01", link: "#" },
+    { id: 2, title: "Project 02", link: "#" },
+    { id: 3, title: "Project 03", link: "#" },
+    { id: 4, title: "Project 04", link: "#" },
+    { id: 5, title: "Project 05", link: "#" },
+  ];
+
+  return (
+    <div className="min-h-screen w-full bg-gray-100 flex flex-col lg:flex-row overflow-hidden">
+
+      
+      <motion.div
+        initial={{ opacity: 0, x: -80 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        transition={{ duration: 1 }}
+        viewport={{ once: true }}
+        className="w-full lg:w-1/2 flex flex-col justify-center 
+                   px-8 sm:px-16 lg:px-24 py-16 lg:py-0"
+      >
+        <h2
+          className="text-4xl sm:text-5xl lg:text-6xl"
+          style={{ fontFamily: "'Allura', cursive" }}
+        >
+          My
+        </h2>
+
+        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-wider -mt-3">
+          PROJECTS
+        </h1>
+
+        <p className="mt-6 text-gray-600 max-w-md text-sm sm:text-base leading-relaxed">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </motion.div>
+
+    
+      <motion.div
+        initial={{ opacity: 0, x: 80 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        transition={{ duration: 1 }}
+        viewport={{ once: true }}
+        className="w-full lg:w-1/2 flex items-center justify-center 
+                   relative py-16 lg:py-0"
+      >
+        
+        <div className="absolute rotate-12 bg-yellow-100 
+                        w-[300px] sm:w-[450px] lg:w-[600px]
+                        h-[350px] sm:h-[500px] lg:h-[700px]
+                        rounded-lg"></div>
+
+        
+        <div className="relative 
+                        h-[300px] sm:h-[350px] lg:h-[400px]
+                        w-[90%] sm:w-[80%]
+                        overflow-y-scroll scroll-smooth 
+                        snap-y snap-mandatory">
+          <div className="flex flex-col">
+            {projects.map((project, index) => (
+              <motion.div
+                key={project.id}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                viewport={{ once: true }}
+                className="flex items-center gap-6 sm:gap-10 
+                           py-10 sm:py-12 snap-start"
+              >
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold opacity-70">
+                  {String(index + 1).padStart(2, "0")}
+                </h1>
+
+                <div>
+                  <h3 className="text-lg sm:text-xl font-semibold">
+                    {project.title}
+                  </h3>
+
+                  <p className="text-xs sm:text-sm text-gray-600 mb-2">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                  </p>
+
+                  <a
+                    href={project.link}
+                    className="text-blue-600 text-sm font-medium hover:underline"
+                  >
+                    View Project →
+                  </a>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </motion.div>
+    </div>
+  );
+}
