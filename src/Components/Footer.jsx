@@ -20,7 +20,6 @@ export default function Footer() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-16 flex flex-col md:flex-row justify-between items-center gap-6">
 
-        {/* Links */}
         <ul className="flex flex-wrap justify-center md:justify-start gap-6 text-gray-700 font-medium">
           {navLinks.map((link) => (
             <li key={link} className="hover:text-black cursor-pointer transition-colors">
@@ -29,7 +28,6 @@ export default function Footer() {
           ))}
         </ul>
 
-        {/* Social Icons */}
         <div className="flex gap-6 text-gray-700 text-xl">
           {socialLinks.map((social, idx) => (
             <a
@@ -45,7 +43,7 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Copyright */}
+  
       <div className="mt-6 text-center text-gray-600 text-sm">
         © {new Date().getFullYear()} Adora Montminy. All rights reserved.
       </div>
