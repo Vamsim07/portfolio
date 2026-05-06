@@ -14,7 +14,7 @@ export default function Footer() {
   const socialLinks = [
     { icon: <FaTwitter />, url: "https://x.com/Vamsim07" },
     { icon: <FaLinkedin />, url: "https://www.linkedin.com/in/vamsim07/" },
-    { icon: <FaInstagram />, url: "https://www.instagram.com/come.wt_me/" },
+    { icon: <FaInstagram />, url: "https://www.instagram.com/vamsim07/" },
     { icon: <FaEnvelope />, url: "mailto:vamsimamidi197@gmail.com" },
     { icon: <FaWhatsapp />, url: "https://wa.me/9948613515" },
     { icon: <FaGithub />, url: "https://github.com/Vamsim07" },

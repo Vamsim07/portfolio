@@ -55,7 +55,7 @@ export default function Experience() {
           className="text-4xl sm:text-5xl lg:text-6xl text-black"
           style={{ fontFamily: "'Allura', cursive" }}
         >
-          Introducing
+          It's My
         </h2>
 
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-wider -mt-3">

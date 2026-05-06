@@ -52,7 +52,7 @@ export default function Contact() {
           Get in Touch
         </h2>
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-wider -mt-3">
-          CONTACT ME
+          WITH ME
         </h1>
         <p className="mt-6 text-gray-700 max-w-md leading-relaxed text-sm sm:text-base">
           I’m always open to new opportunities, collaborations, or just a friendly chat!  

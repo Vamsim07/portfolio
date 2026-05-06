@@ -16,11 +16,11 @@ export default function About() {
           className="text-4xl sm:text-5xl lg:text-6xl text-black"
           style={{ fontFamily: "'Allura', cursive" }}
         >
-          introducing
+          It's My
         </h2>
 
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-wider -mt-3">
-          ABOUT ME
+          INTRODUCTION
         </h1>
 
         <p className="mt-6 text-gray-700 max-w-md leading-relaxed text-sm sm:text-base">
@@ -49,7 +49,7 @@ export default function About() {
       >
         <div className="relative">
           <img
-            src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+            src="src\images\Picture.jpeg"
             alt="Profile"
             className="w-[280px] sm:w-[350px] lg:w-[420px] h-[360px] sm:h-[450px] lg:h-[520px] object-cover shadow-xl"
           />
@@ -63,10 +63,10 @@ export default function About() {
                        bg-[#e9dfcf] px-6 sm:px-10 py-3 sm:py-4 shadow-md text-center"
           >
             <h3 className="text-lg sm:text-xl font-semibold">
-              Adora Montminy
+              Vamsi Mamidi
             </h3>
             <p className="text-gray-700 text-xs sm:text-sm">
-              Graphic Designer
+              Full Stack Developer
             </p>
           </motion.div>
         </div>
