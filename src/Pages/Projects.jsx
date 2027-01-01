@@ -7,7 +7,7 @@ export default function Projects() {
       title: "Portfolio",
       description:
         "Responsive personal portfolio with React and Tailwind CSS.",
-      link: "#",
+      link: "https://vamsim07-portfolio.vercel.app",
     },
     {
       id: 2,
