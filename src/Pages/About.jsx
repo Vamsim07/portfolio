@@ -49,7 +49,7 @@ export default function About() {
       >
         <div className="relative">
           <img
-            src="src\images\Picture.jpeg"
+            src="src\images\picture.jpeg"
             alt="Profile"
             className="w-[280px] sm:w-[350px] lg:w-[420px] h-[360px] sm:h-[450px] lg:h-[520px] object-cover shadow-xl"
           />

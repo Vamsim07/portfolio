@@ -18,7 +18,7 @@ export default function Hero() {
         className="absolute left-6 sm:left-20 w-72 h-72 sm:w-[420px] sm:h-[420px] bg-[#7a4b24] rounded-full overflow-hidden shadow-xl"
       >
         <img
-          src="src\images\Picture1.jpeg"
+          src="src\images\picture1.jpeg"
           alt="Profile"
           className="w-full h-full object-cover"
         />
