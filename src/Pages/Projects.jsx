@@ -4,24 +4,24 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: "Portfolio Website",
+      title: "Portfolio",
       description:
         "Responsive personal portfolio with React and Tailwind CSS.",
       link: "#",
     },
     {
       id: 2,
-      title: "E-Commerce App",
+      title: "Harvest E-Commerce",
       description:
-        "Full-stack MERN app with product listing, cart, and checkout.",
-      link: "#",
+        "A responsive agricultural e-commerce website built using Angular, Bootstrap, HTML, and CSS. Users can browse harvest products, view product details, add products to their cart, place combo orders, and view their order history. Includes separate admin and user login functionality.\n\nDemo Login Credentials:\nAdmin: admin | Password: 12345\nUser: vamsi | Password: vam123",
+      link: "https://anu-harvest-tau.vercel.app/",
     },
     {
       id: 3,
-      title: "Task Manager",
+      title: "Detection of DDOS",
       description:
-        "Task management tool with authentication and CRUD operations.",
-      link: "#",
+        "DDoS (Distributed Denial-of-Service) attack detection in Wireless Sensor Networks is a cybersecurity research topic focused on identifying and preventing malicious nodes from overwhelming network resources, disrupting communication, or exhausting sensor-node energy.",
+      link: "https://github.com/Vamsim07/Detection-of-DDOS-in-WSN-using-ML",
     },
     {
       id: 4,

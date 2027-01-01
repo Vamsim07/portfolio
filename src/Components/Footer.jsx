@@ -1,16 +1,24 @@
-import { NavLink } from "react-router-dom";
+
 import { motion } from "framer-motion";
-import { FaTwitter, FaLinkedin, FaInstagram, FaEnvelope, FaWhatsapp, FaGithub } from "react-icons/fa";
+import {
+  FaTwitter,
+  FaLinkedin,
+  FaInstagram,
+  FaEnvelope,
+  FaWhatsapp,
+  FaGithub,
+} from "react-icons/fa";
 
 export default function Footer() {
   const navLinks = [
-    { name: "Home", path: "/" },
-    { name: "About", path: "/about" },
-    { name: "Skills", path: "/skills" },
-    { name: "Projects", path: "/projects" },
-    { name: "Work Experience", path: "/work-experience" },
-    { name: "Contact", path: "/contact" },
+    { name: "Home", path: "#home" },
+    { name: "About", path: "#about" },
+    { name: "Skills", path: "#skills" },
+    { name: "Projects", path: "#projects" },
+    { name: "Work Experience", path: "#experience" },
+    { name: "Contact", path: "#contact" },
   ];
+
   const socialLinks = [
     { icon: <FaTwitter />, url: "https://x.com/Vamsim07" },
     { icon: <FaLinkedin />, url: "https://www.linkedin.com/in/vamsim07/" },
@@ -18,7 +26,6 @@ export default function Footer() {
     { icon: <FaEnvelope />, url: "mailto:vamsimamidi197@gmail.com" },
     { icon: <FaWhatsapp />, url: "https://wa.me/9948613515" },
     { icon: <FaGithub />, url: "https://github.com/Vamsim07" },
-
   ];
 
   return (
@@ -33,16 +40,12 @@ export default function Footer() {
         <ul className="hidden md:flex space-x-8 text-gray-700 font-medium">
           {navLinks.map((link) => (
             <li key={link.name}>
-              <NavLink
-                to={link.path}
-                className={({ isActive }) =>
-                  isActive
-                    ? "text-black font-bold transition-colors"
-                    : "hover:text-black transition-colors"
-                }
+              <a
+                href={link.path}
+                className="hover:text-black transition-colors"
               >
                 {link.name}
-              </NavLink>
+              </a>
             </li>
           ))}
         </ul>
@@ -52,8 +55,9 @@ export default function Footer() {
             <a
               key={idx}
               href={social.url}
-              target="_blank"
+              target={social.url.startsWith("mailto:") ? undefined : "_blank"}
               rel="noopener noreferrer"
+              aria-label="Social media link"
               className="hover:text-black transition-colors"
             >
               {social.icon}
@@ -62,7 +66,6 @@ export default function Footer() {
         </div>
       </div>
 
-  
       <div className="mt-6 text-center text-gray-600 text-sm">
         © {new Date().getFullYear()} Vamsi Mamidi. All rights reserved.
       </div>

@@ -1,17 +1,17 @@
+
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navLinks = [
-    { name: "Home", path: "/" },
-    { name: "About", path: "/about" },
-    { name: "Skills", path: "/skills" },
-    { name: "Projects", path: "/projects" },
-    { name: "Work Experience", path: "/work-experience" },
-    { name: "Contact", path: "/contact" },
+    { name: "Home", path: "#home" },
+    { name: "About", path: "#about" },
+    { name: "Skills", path: "#skills" },
+    { name: "Projects", path: "#projects" },
+    { name: "Work Experience", path: "#experience" },
+    { name: "Contact", path: "#contact" },
   ];
 
   return (
@@ -22,25 +22,26 @@ export default function Navbar() {
       className="w-full bg-white shadow-md fixed top-0 left-0 z-50"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-16 flex justify-between items-center h-16">
-        <h1 className="text-2xl font-bold text-black">Vamsi</h1>
 
+        <a href="#home" className="text-2xl font-bold text-black">
+          Vamsi
+        </a>
+
+        {/* Desktop Navbar */}
         <ul className="hidden md:flex space-x-8 text-gray-700 font-medium">
           {navLinks.map((link) => (
             <li key={link.name}>
-              <NavLink
-                to={link.path}
-                className={({ isActive }) =>
-                  isActive
-                    ? "text-black font-bold transition-colors"
-                    : "hover:text-black transition-colors"
-                }
+              <a
+                href={link.path}
+                className="hover:text-black transition-colors"
               >
                 {link.name}
-              </NavLink>
+              </a>
             </li>
           ))}
         </ul>
 
+        {/* Mobile Menu Button */}
         <button
           className="md:hidden text-gray-700 focus:outline-none"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -49,6 +50,7 @@ export default function Navbar() {
         </button>
       </div>
 
+      {/* Mobile Navbar */}
       {menuOpen && (
         <motion.ul
           initial={{ opacity: 0, y: -20 }}
@@ -58,17 +60,13 @@ export default function Navbar() {
         >
           {navLinks.map((link) => (
             <li key={link.name} className="w-full text-center">
-              <NavLink
-                to={link.path}
+              <a
+                href={link.path}
                 onClick={() => setMenuOpen(false)}
-                className={({ isActive }) =>
-                  isActive
-                    ? "text-black font-bold transition-colors"
-                    : "text-gray-700 hover:text-black transition-colors"
-                }
+                className="block text-gray-700 hover:text-black transition-colors"
               >
                 {link.name}
-              </NavLink>
+              </a>
             </li>
           ))}
         </motion.ul>

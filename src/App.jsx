@@ -1,7 +1,9 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+
 import './App.css'
+
 import Footer from './Components/Footer'
 import Navbar from './Components/Navbar'
+
 import About from './Pages/About'
 import Hero from './Pages/Hero'
 import Projects from './Pages/Projects'
@@ -10,21 +12,37 @@ import Skills from './Pages/Skills'
 import Experience from './Pages/Experience'
 
 function App() {
- 
   return (
     <>
-    <Router>
       <Navbar />
-      <Routes>
-        <Route path="/" element={<Hero />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/Skills" element={<Skills />} />
-        <Route path="/projects" element={<Projects />} />
-        <Route path="/work-experience" element={<Experience /> } />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
+
+      <main className="pt-16">
+        <section id="home">
+          <Hero />
+        </section>
+
+        <section id="about">
+          <About />
+        </section>
+
+        <section id="skills">
+          <Skills />
+        </section>
+
+        <section id="projects">
+          <Projects />
+        </section>
+
+        <section id="experience">
+          <Experience />
+        </section>
+
+        <section id="contact">
+          <Contact />
+        </section>
+      </main>
+
       <Footer />
-    </Router>
     </>
   )
 }
