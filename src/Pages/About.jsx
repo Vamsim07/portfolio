@@ -47,7 +47,7 @@ export default function About() {
 
         {/* Download CV */}
         <a
-          href="/Vamsi-CV.pdf"
+          href="public\images\Resume.pdf"
           download="Vamsi-Mamidi-CV.pdf"
           className="mt-8 inline-flex items-center justify-center bg-[#806f54] text-white font-semibold px-5 py-3 rounded-lg shadow-md hover:bg-gray-700 transition-colors w-fit"
         >
