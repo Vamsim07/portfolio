@@ -25,9 +25,9 @@ export default function Projects() {
     },
     {
       id: 4,
-      title: "Blog Platform",
-      description: "Blogging platform using React, Node.js, MongoDB.",
-      link: "#",
+      title: "Beauty Parlour",
+      description: "Client-side beauty parlour website built with React and Tailwind CSS, featuring a responsive design, interactive UI components, and smooth navigation for an enhanced user experience.",
+      link: "https://beauty-parlour-opal.vercel.app",
     },
     {
       id: 5,
