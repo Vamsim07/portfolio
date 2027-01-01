@@ -1,16 +1,14 @@
+
 import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
     <div className="relative min-h-screen bg-gray-100 flex items-center justify-center overflow-hidden px-6">
 
-      
       <div className="absolute top-0 right-0 w-72 h-72 sm:w-96 sm:h-96 bg-[#e9dfcf] rounded-full"></div>
 
-      
       <div className="absolute bottom-10 right-24 w-56 h-56 sm:w-80 sm:h-80 bg-[#e9dfcf] rounded-full"></div>
 
-      
       <motion.div
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -18,16 +16,14 @@ export default function Hero() {
         className="absolute left-6 sm:left-20 w-72 h-72 sm:w-[420px] sm:h-[420px] bg-[#7a4b24] rounded-full overflow-hidden shadow-xl"
       >
         <img
-          src="src\images\picture1.jpeg"
+          src="/images/picture1.jpeg"
           alt="Profile"
           className="w-full h-full object-cover"
         />
       </motion.div>
 
-      
       <div className="relative z-10 text-center">
 
-        
         <motion.h2
           initial={{ opacity: 0, y: -40 }}
           animate={{ opacity: 1, y: 0 }}
@@ -38,19 +34,16 @@ export default function Hero() {
           Welcome to My
         </motion.h2>
 
-        
         <motion.h1
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
           className="text-5xl sm:text-7xl lg:text-8xl font-extrabold tracking-wide flex justify-center"
         >
-          
           <span className="text-transparent stroke-text">
             POR
           </span>
 
-          
           <span className="text-black">
             TFOLIO
           </span>
@@ -62,8 +55,9 @@ export default function Hero() {
           transition={{ delay: 0.8 }}
           className="mt-4 text-lg tracking-wide"
         >
-        by Vamsi
+          by Vamsi
         </motion.p>
+
       </div>
     </div>
   );
